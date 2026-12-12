@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Risk Screener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Climate Risk Screener</h1>
+        <p>Check environmental conditions in your location.</p>
+
+        <form id="riskForm">
+            <label>Location</label>
+            <input type="text" id="location" placeholder="Enter location" required>
+
+            <label>Rainfall (mm)</label>
+            <input type="number" id="rainfall" min="0" placeholder="e.g. 85" required>
+
+            <label>Slope (degrees)</label>
+            <input type="number" id="slope" min="0" max="90" placeholder="e.g. 35" required>
+
+            <label>Surface change detected?</label>
+            <select id="change">
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+            </select>
+
+            <button type="submit">Analyze Risk</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
